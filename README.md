@@ -203,8 +203,6 @@ Match
 
 Both programs compiled successfully using C++17 during AI-assisted testing. All four tests matched the expected calculations and no compiler warnings were produced.
 
-Independent verification: [Confirm the results after personally compiling and running both programs.]
-
 Code Explanations
 
 1. Why must a percentage be divided by 100 before using it in a formula?
